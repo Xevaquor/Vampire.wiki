@@ -19,4 +19,6 @@ Wyświetla panel z historią i pomiarami
 GET /report/GUID
 Przygotowuje raport do druku
 
-Autoryzacja mogła by się odbywać na podstawie push notification.
+Autoryzacja mogła by się odbywać na podstawie push notification:
+
+Kiedy user przegląda dane na swoim telefonie to jest OK. Kiedy natomiast próbuje wbić przez przeglądarkę to dostaje push notification z jednorazowym kodem który da mu dostęp
