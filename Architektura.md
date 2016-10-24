@@ -18,3 +18,5 @@ Wyświetla panel z historią i pomiarami
 
 GET /report/GUID
 Przygotowuje raport do druku
+
+Autoryzacja mogła by się odbywać na podstawie push notification.
