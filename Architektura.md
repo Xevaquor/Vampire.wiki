@@ -10,4 +10,11 @@ Serwer:
 POST /measurement/GUID
 Zapisuje pomiar
 
-GET
+GET /measurement/GUID
+Pobiera historię pomiarów
+
+GET /GUID
+Wyświetla panel z historią i pomiarami
+
+GET /report/GUID
+Przygotowuje raport do druku
